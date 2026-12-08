@@ -22,6 +22,10 @@
   ol { padding-left:1.3em; } li { margin:.25em 0; }
   code { font-size:.88em; background:#8881; padding:1px 5px; border-radius:6px; }
   .kbd { font-weight:600; }
+  .shots { display:flex; gap:12px; flex-wrap:wrap; margin:.6em 0 .2em; }
+  .shots figure { margin:0; flex:1 1 240px; }
+  .shots img { width:100%; border-radius:10px; box-shadow:0 1px 4px #0003; }
+  .shots figcaption { font-size:.85rem; color:var(--muted); text-align:center; }
 </style>
 </head>
 <body>
@@ -63,6 +67,10 @@
       <li>Apri il file. Nella finestra blu «Windows ha protetto il PC» clicca <span class="kbd">Ulteriori informazioni</span>,
       controlla che l'app sia <em>SecretClip</em>, poi <span class="kbd">Esegui comunque</span>.</li>
     </ol>
+    <div class="shots">
+      <figure><img src="img/smartscreen-1.png" alt="Finestra SmartScreen: clic su More info / Ulteriori informazioni" loading="lazy"><figcaption>1 · <em>Ulteriori informazioni</em> (More info)</figcaption></figure>
+      <figure><img src="img/smartscreen-2.png" alt="Finestra SmartScreen con il pulsante Run anyway / Esegui comunque" loading="lazy"><figcaption>2 · <em>Esegui comunque</em> (Run anyway)</figcaption></figure>
+    </div>
     <details>
       <summary>Vuoi verificare che il file sia autentico?</summary>
       <p>In PowerShell, nella cartella Download: <code>Get-FileHash .\SecretClip_0.4.1_x64-setup.exe</code>
@@ -86,6 +94,10 @@
       <li>Open the file. In the blue "Windows protected your PC" window click <span class="kbd">More info</span>,
       check that the app is <em>SecretClip</em>, then <span class="kbd">Run anyway</span>.</li>
     </ol>
+    <div class="shots">
+      <figure><img src="img/smartscreen-1.png" alt="SmartScreen window: click More info" loading="lazy"><figcaption>1 · <em>More info</em></figcaption></figure>
+      <figure><img src="img/smartscreen-2.png" alt="SmartScreen window with the Run anyway button" loading="lazy"><figcaption>2 · <em>Run anyway</em></figcaption></figure>
+    </div>
     <details>
       <summary>Want to check that the file is genuine?</summary>
       <p>In PowerShell, in your Downloads folder: <code>Get-FileHash .\SecretClip_0.4.1_x64-setup.exe</code>
